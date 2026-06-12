@@ -1,16 +1,13 @@
 # Nate — Blue Eyes Security
 
-Independent Web3 security auditor — Solidity (EVM) and Rust (Stellar/Soroban).
-Accounting, precision, and invariant bugs: the class of finding that has to survive
-an executable proof of concept before it reaches a report.
+Independent Web3 security auditor and founder of Blue Eyes Security — Solidity (EVM) and Rust (Stellar/Soroban).
 
 **13+ paid contest placements · 1× 1st place · 6× top-10 · 8× top-25** — across Code4rena and Sherlock, competing as [PolarizedLight](https://audits.sherlock.xyz/watson/PolarizedLight) (team on Code4rena) and solo as [@Auditor_Nate](https://code4rena.com/@Auditor_Nate).
 
 **Site:** [blueeyessec.com](https://blueeyessec.com) · **X:** [@auditor_nate](https://x.com/auditor_nate) · **Code4rena:** [@Auditor_Nate](https://code4rena.com/@Auditor_Nate) / [@PolarizedLight](https://code4rena.com/@PolarizedLight) · **Sherlock:** [PolarizedLight](https://audits.sherlock.xyz/watson/PolarizedLight)
 
-Every public engagement links to its report, submission, or contest page. Private
-engagements appear as REDACTED rows — protocol type, stack, and date shown; client
-identity withheld by agreement (clients can verify on request).
+Every public engagement links to its report, submission, or contest page. Private NDA
+engagements appear as REDACTED rows — protocol type, stack, and date shown.
 
 ---
 
