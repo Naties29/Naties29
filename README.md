@@ -70,9 +70,9 @@ methodology behind the public results above. Client identities withheld by agree
 
 | Completed | Protocol type | Stack | Result |
 |---|---|---|---|
-| Jun 2026 | REDACTED — Cross-chain bridge (core EVM contracts) | Solidity | Report private |
 | Jul 2025 | REDACTED — Liquid staking (LST) | Solidity | Report private |
 | Jul 2025 | REDACTED — Uniswap V4 hook library | Solidity | Report private |
+| Jun 2025 | REDACTED — Cross-chain bridge (core EVM contracts) | Solidity | Report private |
 
 ---
 
