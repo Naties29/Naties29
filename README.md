@@ -1,4 +1,4 @@
-# Nate — Blue Eyes Security
+# Auditor_Nate — Blue Eyes Security
 
 Independent Web3 security auditor and founder of Blue Eyes Security — Solidity (EVM) and Rust (Stellar/Soroban).
 
