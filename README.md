@@ -15,7 +15,6 @@ engagements appear as REDACTED rows — protocol type, stack, and date shown.
 
 | Completed | Engagement | Type | Platform | Protocol / Stack | Result |
 |---|---|---|---|---|---|
-| Jun 2026 | **REDACTED** | Hybrid security private audit (NDA) | Direct | Cross-chain bridge — core EVM contracts · Solidity | Report private |
 | Apr 2026 | MoneTrix | Contest — QA | Code4rena | Stablecoin yield layer (Hyperliquid) | **A-grade QA report** ([submission](https://code4rena.com/audits/2026-04-monetrix/submissions/S-1012)) |
 | Apr 2026 | LayerZero — Stellar Endpoint | Contest — QA | Code4rena | Cross-chain messaging · Soroban/Rust | **A-grade QA report** ([submission](https://code4rena.com/audits/2026-04-layerzero-stellar-endpoint/submissions/S-1188)) |
 | Nov 2025 | Swafe | Contest — QA | Code4rena | Keyless access / identity | B-grade QA report ([submission](https://code4rena.com/audits/2025-11-swafe/submissions/S-926)) |
@@ -25,6 +24,7 @@ engagements appear as REDACTED rows — protocol type, stack, and date shown.
 | Aug 2025 | Morpheus | Contest — team | Code4rena | AI agent infrastructure | **6th place** |
 | Jul 2025 | **REDACTED** | Hybrid security private audit (NDA) | Direct | Liquid staking (LST) · Solidity | Report private |
 | Jul 2025 | **REDACTED** | Hybrid security private audit (NDA) | Direct | Uniswap V4 hook library · Solidity | Report private |
+| Jun 2025 | **REDACTED** | Hybrid security private audit (NDA) | Direct | Cross-chain bridge — core EVM contracts · Solidity | Report private |
 | Jun 2025 | DODO Cross-Chain DEX | Contest | Sherlock | Cross-chain DEX | 46th · **valid Medium** ([contest](https://audits.sherlock.xyz/contests/991)) |
 | May 2025 | Blackhole | Contest — team | Code4rena | DEX / liquidity hub (Avalanche) | **4th place · 1 Medium (authored solo)** ([contest](https://code4rena.com/audits/2025-05-blackhole)) |
 | Feb 2025 | Virtuals Protocol | Contest — team | Code4rena | AI agents | 35th · **1 Medium** ([report](https://code4rena.com/reports/2025-04-virtuals-protocol)) |
