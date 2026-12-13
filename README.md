@@ -1,17 +1,64 @@
 # Auditor_Nate — Blue Eyes Security
 
-Independent Web3 security auditor and founder of Blue Eyes Security — Solidity (EVM) and Rust (Stellar/Soroban).
+Hybrid security engineer and founder of Blue Eyes Security. I audit Solidity (EVM) and Rust (Solana / SVM, Stellar / Soroban) smart contracts, and I specialize in RWA tokenization and DeFi.
 
-**13+ paid contest placements · 1× 1st place · 6× top-10 · 8× top-25** — across Code4rena and Sherlock, competing as [PolarizedLight](https://audits.sherlock.xyz/watson/PolarizedLight) (team on Code4rena) and solo as [@Auditor_Nate](https://code4rena.com/@Auditor_Nate).
+- **Contracted auditor for Cyfrin.** 11 private audits since June 2026, including lead auditor on the current one.
+- **Invite-only researcher in Pashov Audit Group private hunts.** 10 hunts, with **1st place overall** in a 2026 lending + vault hunt.
+- **26 private engagements**: 11 Cyfrin, 10 Pashov, 2 Shieldify, and 3 earlier private reviews.
+- **150+ findings reported since 2024**: 3 High, 17 Medium, 133 Low / Info / QA.
+- **Public contests**: 1st place at Code4rena Ronin, 6 top-10 finishes and 27 published QA reports. I compete as [PolarizedLight](https://audits.sherlock.xyz/watson/PolarizedLight) on a team and as [@Auditor_Nate](https://code4rena.com/@Auditor_Nate) solo.
+
+AI tooling I built myself runs on every engagement. The models propose; I decide validity and severity, and every High and Medium carries a proof of concept that shows the harm.
 
 **Site:** [blueeyessec.com](https://blueeyessec.com) · **X:** [@auditor_nate](https://x.com/auditor_nate) · **Code4rena:** [@Auditor_Nate](https://code4rena.com/@Auditor_Nate) / [@PolarizedLight](https://code4rena.com/@PolarizedLight) · **Sherlock:** [PolarizedLight](https://audits.sherlock.xyz/watson/PolarizedLight)
 
-Every public engagement links to its report, submission, or contest page. Private NDA
-engagements appear as REDACTED rows — protocol type, stack, and date shown.
+Private work is under NDA, so each private audit below shows the **protocol type, stack and date only**. No protocol names are given. Every public contest links to its report, submission or contest page.
 
 ---
 
-## Timeline — all engagements, newest first
+## Private audits — 2026, newest first
+
+| Date | Firm | Protocol type | Stack | Role / result |
+|---|---|---|---|---|
+| Nov – Dec 2026 | Cyfrin | RWA — tokenized real-estate positions, delivery-versus-payment settlement | Solidity | **Lead auditor**; fix review in progress |
+| Nov – Dec 2026 | Pashov (invite-only) | RWA platform — liquid locker and gauge rewards | Solidity | In progress |
+| Nov – Dec 2026 | Shieldify | Multi-chain market-maker pool, LP yield and treasury | Solidity | Reported 1 High, 4 Medium, 2 Low; judging pending |
+| Nov 2026 | Cyfrin | RWA — deployed tokenized-fund contracts with cross-chain bridges | Solidity | Co-authored a 43-finding final report |
+| Nov 2026 | Pashov (invite-only) | Cross-chain order settlement (diff review) | Solidity | **Valid Medium** |
+| Oct – Nov 2026 | Cyfrin | DeFi — token launchpad on Uniswap v4 hooks | Solidity | 10 valid findings; fix review of all 43 report issues |
+| Oct 2026 | Pashov (invite-only) | Lending protocol + tokenized vault (two-part hunt) | Solidity | **1st place overall** |
+| Oct 2026 | Pashov (invite-only) | Intent-based lending and order filling | Solidity | 3 valid Lows |
+| Oct 2026 | Cyfrin | RWA — on-chain compliance policy engine | Rust / Solana | **20 of 20 submissions valid** (1 Medium, 10 Low, 9 Info) |
+| Sep 2026 | Cyfrin | RWA — tokenized-asset routing program | Rust / Solana | Valid finding |
+| Sep 2026 | Pashov (invite-only) | Stablecoin reserves | Solidity | **Valid Medium** + 2 valid Lows |
+| Sep 2026 | Cyfrin | Staking and governance | Solidity | 4 valid findings |
+| Sep 2026 | Pashov (invite-only) | Yield tokenization | Solidity | **Valid Medium** |
+| Sep 2026 | Cyfrin | RWA — tokenized fund, deployment-diff review (first of its kind) | Solidity | Completed |
+| Aug – Sep 2026 | Shieldify | RWA vault + off-chain bridge, keeper and indexer services | Solidity, TypeScript | **20 of the 32 final-report findings are mine, including 4 of the 5 Mediums** |
+| Aug 2026 | Cyfrin | RWA — vault registrar and token access control | Rust / Solana | Completed |
+| Aug 2026 | Pashov (invite-only) | ERC-7540 asynchronous tokenized vault | Solidity | Completed |
+| Aug 2026 | Pashov (invite-only) | RWA price oracle | Solidity | Completed |
+| Aug 2026 | Pashov (invite-only) | Vault manager — multi-asset, gold-backed assets | Solidity | 2 valid findings |
+| Jul 2026 | Cyfrin | Yield oracle integration | Rust / Solana | Completed |
+| Jul 2026 | Cyfrin | Price oracle | Rust / Solana | Completed |
+| Jul 2026 | Pashov (invite-only) | ve-tokenomics and gauge governance | Solidity | 3 valid findings |
+| Jun – Jul 2026 | Cyfrin | Marketplace | Rust / Solana (SVM) | Completed |
+
+**Coverage:** RWA tokenization and compliance · tokenized funds · cross-chain bridges · lending · vaults (ERC-4626 / ERC-7540) · yield tokenization · stablecoin reserves · oracles · staking, governance and ve-tokenomics · order settlement · Uniswap v4 hooks · market makers.
+
+---
+
+## Earlier private reviews (2025)
+
+| Completed | Protocol type | Stack | Result |
+|---|---|---|---|
+| Jul 2025 | Liquid staking (LST) | Solidity | Report private |
+| Jul 2025 | Uniswap v4 hook library | Solidity | Report private |
+| Jun 2025 | Cross-chain bridge — core EVM contracts | Solidity | Report private |
+
+---
+
+## Public contests, newest first
 
 | Completed | Engagement | Type | Platform | Protocol / Stack | Result |
 |---|---|---|---|---|---|
@@ -22,9 +69,6 @@ engagements appear as REDACTED rows — protocol type, stack, and date shown.
 | Sep 2025 | Super DCA Liquidity Network | Contest | Sherlock | DCA liquidity network · Uniswap V4 hooks · Solidity | **18th · valid High** ([contest](https://audits.sherlock.xyz/contests/1171)) · [writeup + fork PoC](findings/super-dca-high.md) |
 | Sep 2025 | Monad | Contest — QA | Code4rena | Layer 1 (parallel-execution EVM) | B-grade QA report ([submission](https://code4rena.com/audits/2025-09-monad/submissions/S-826)) |
 | Aug 2025 | Morpheus | Contest — team | Code4rena | AI agent infrastructure | **6th place** |
-| Jul 2025 | **REDACTED** | Hybrid security private audit (NDA) | Direct | Liquid staking (LST) · Solidity | Report private |
-| Jul 2025 | **REDACTED** | Hybrid security private audit (NDA) | Direct | Uniswap V4 hook library · Solidity | Report private |
-| Jun 2025 | **REDACTED** | Hybrid security private audit (NDA) | Direct | Cross-chain bridge — core EVM contracts · Solidity | Report private |
 | Jun 2025 | DODO Cross-Chain DEX | Contest | Sherlock | Cross-chain DEX | 46th · **valid Medium** ([contest](https://audits.sherlock.xyz/contests/991)) |
 | May 2025 | Blackhole | Contest — team | Code4rena | DEX / liquidity hub (Avalanche) | **4th place · 1 Medium (authored solo)** ([contest](https://code4rena.com/audits/2025-05-blackhole)) |
 | Feb 2025 | Virtuals Protocol | Contest — team | Code4rena | AI agents | 35th · **1 Medium** ([report](https://code4rena.com/reports/2025-04-virtuals-protocol)) |
@@ -57,26 +101,13 @@ Team rows = Team PolarizedLight; all other rows = solo as @Auditor_Nate.
 
 ## QA / low-severity reports
 
-**23 published QA reports** across Code4rena contests, including A-grades for
+**27 published QA reports** across Code4rena contests, including A-grades for
 MoneTrix, LayerZero — Stellar Endpoint, and Megapot (team). Linked submissions in
-the timeline above; report files added under [`reports/`](reports/) where available.
+the contest table above; report files added under [`reports/`](reports/) where available.
 
 ---
 
-## Private engagements (NDA) — hybrid security private audits
-
-AI-assisted analysis combined with manual review and operator judgment — the same
-methodology behind the public results above. Client identities withheld by agreement.
-
-| Completed | Protocol type | Stack | Result |
-|---|---|---|---|
-| Jul 2025 | REDACTED — Liquid staking (LST) | Solidity | Report private |
-| Jul 2025 | REDACTED — Uniswap V4 hook library | Solidity | Report private |
-| Jun 2025 | REDACTED — Cross-chain bridge (core EVM contracts) | Solidity | Report private |
-
----
-
-## Protocols helped secure (contest credits)
+## Protocols helped secure (public contest credits)
 
 Phi · Reserve Protocol · Ronin Network · Axelar Network · Chakra Chain · Morpheus ·
 Flex Perpetuals · Virtuals Protocol · Blackhole · Megapot · Concrete · Lambo.win ·
@@ -86,5 +117,5 @@ TraitForge · Super DCA · DODO · Monad · Swafe · MoneTrix · LayerZero (Stel
 
 ## Engage
 
-Fixed-scope audits with a fixed quote at scoping — [blueeyessec.com](https://blueeyessec.com).
+Fixed-scope Solidity and Rust audits with one fixed quote at scoping: [blueeyessec.com](https://blueeyessec.com).
 Direct line: [@auditor_nate](https://x.com/auditor_nate).
