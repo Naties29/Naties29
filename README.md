@@ -12,7 +12,7 @@ AI tooling I built myself runs on every engagement. The models propose; I decide
 
 **Site:** [blueeyessec.com](https://blueeyessec.com) · **X:** [@auditor_nate](https://x.com/auditor_nate) · **Code4rena:** [@Auditor_Nate](https://code4rena.com/@Auditor_Nate) / [@PolarizedLight](https://code4rena.com/@PolarizedLight) · **Sherlock:** [PolarizedLight](https://audits.sherlock.xyz/watson/PolarizedLight)
 
-Private work is under NDA, so each private audit below shows the **protocol type, stack and date only**. No protocol names are given. Every public contest links to its report, submission or contest page.
+Private work is under NDA, so each private audit below shows the **protocol type, stack and date only**. No protocol names are given. Cyfrin audits are team efforts, so their result is the final report's total. Every public contest links to its report, submission or contest page.
 
 ---
 
@@ -23,26 +23,26 @@ Private work is under NDA, so each private audit below shows the **protocol type
 | Nov – Dec 2026 | Cyfrin | RWA — tokenized real-estate positions, delivery-versus-payment settlement | Solidity | In progress |
 | Nov – Dec 2026 | Pashov (invite-only) | RWA platform — liquid locker and gauge rewards | Solidity | In progress |
 | Nov – Dec 2026 | Shieldify | Multi-chain market-maker pool, LP yield and treasury | Solidity | Reported 1 High, 4 Medium, 2 Low; judging pending |
-| Nov 2026 | Cyfrin | RWA — deployed tokenized-fund contracts with cross-chain bridges | Solidity | Co-authored a 43-finding final report |
+| Nov 2026 | Cyfrin | RWA — deployed tokenized-fund contracts with cross-chain bridges | Solidity | Report: 43 findings — 7 Medium, 14 Low, 22 Info |
 | Nov 2026 | Pashov (invite-only) | Cross-chain order settlement (diff review) | Solidity | **Valid Medium** |
-| Oct – Nov 2026 | Cyfrin | DeFi — token launchpad on Uniswap v4 hooks | Solidity | 10 valid findings; fix review of all 43 report issues |
+| Oct – Nov 2026 | Cyfrin | DeFi — token launchpad on Uniswap v4 hooks | Solidity | Report: 43 findings — 5 Medium, 22 Low, 16 Info; fix review |
 | Oct 2026 | Pashov (invite-only) | Lending protocol + tokenized vault (two-part hunt) | Solidity | **1st place overall** |
 | Oct 2026 | Pashov (invite-only) | Intent-based lending and order filling | Solidity | 3 valid Lows |
-| Oct 2026 | Cyfrin | RWA — on-chain compliance policy engine | Rust / Solana | **20 of 20 submissions valid** (1 Medium, 10 Low, 9 Info) |
-| Sep 2026 | Cyfrin | RWA — tokenized-asset routing program | Rust / Solana | Valid finding |
+| Oct 2026 | Cyfrin | RWA — on-chain compliance policy engine | Rust / Solana | Final report delivered |
+| Sep 2026 | Cyfrin | RWA — tokenized-asset routing program | Rust / Solana | Report: 2 Info |
 | Sep 2026 | Pashov (invite-only) | Stablecoin reserves | Solidity | **Valid Medium** + 2 valid Lows |
-| Sep 2026 | Cyfrin | Staking and governance | Solidity | 4 valid findings |
+| Sep 2026 | Cyfrin | Staking and governance | Solidity | Report: 20 findings — 1 Medium, 2 Low, 16 Info, 1 Gas |
 | Sep 2026 | Pashov (invite-only) | Yield tokenization | Solidity | **Valid Medium** |
-| Sep 2026 | Cyfrin | RWA — tokenized fund, deployment-diff review (first of its kind) | Solidity | Completed |
+| Sep 2026 | Cyfrin | RWA — tokenized fund, deployment-diff review (first of its kind) | Solidity | Report: 15 findings — 3 Low, 12 Info |
 | Aug – Sep 2026 | Shieldify | RWA vault + off-chain bridge, keeper and indexer services | Solidity, TypeScript | **20 of the 32 final-report findings are mine, including 4 of the 5 Mediums** |
-| Aug 2026 | Cyfrin | RWA — vault registrar and token access control | Rust / Solana | Completed |
+| Aug 2026 | Cyfrin | RWA — vault registrar and token access control | Rust / Solana | Final report delivered |
 | Aug 2026 | Pashov (invite-only) | ERC-7540 asynchronous tokenized vault | Solidity | Completed |
 | Aug 2026 | Pashov (invite-only) | RWA price oracle | Solidity | Completed |
 | Aug 2026 | Pashov (invite-only) | Vault manager — multi-asset, gold-backed assets | Solidity | 2 valid findings |
-| Jul 2026 | Cyfrin | Yield oracle integration | Rust / Solana | Completed |
-| Jul 2026 | Cyfrin | Price oracle | Rust / Solana | Completed |
+| Jul 2026 | Cyfrin | Yield oracle integration | Rust / Solana | Final report delivered |
+| Jul 2026 | Cyfrin | Price oracle | Rust / Solana | Final report delivered |
 | Jul 2026 | Pashov (invite-only) | ve-tokenomics and gauge governance | Solidity | 3 valid findings |
-| Jun – Jul 2026 | Cyfrin | Marketplace | Rust / Solana (SVM) | Completed |
+| Jun – Jul 2026 | Cyfrin | Marketplace | Rust / Solana (SVM) | Final report delivered |
 
 **Coverage:** RWA tokenization and compliance · tokenized funds · cross-chain bridges · lending · vaults (ERC-4626 / ERC-7540) · yield tokenization · stablecoin reserves · oracles · staking, governance and ve-tokenomics · order settlement · Uniswap v4 hooks · market makers.
 
