@@ -2,7 +2,7 @@
 
 Hybrid security engineer and founder of Blue Eyes Security. I audit Solidity (EVM) and Rust (Solana / SVM, Stellar / Soroban) smart contracts, and I specialize in RWA tokenization and DeFi.
 
-- **Contracted auditor for Cyfrin.** 11 private audits since June 2026, including lead auditor on the current one.
+- **Contracted auditor for Cyfrin.** 11 private audits since June 2026.
 - **Invite-only researcher in Pashov Audit Group private hunts.** 10 hunts, with **1st place overall** in a 2026 lending + vault hunt.
 - **26 private engagements**: 11 Cyfrin, 10 Pashov, 2 Shieldify, and 3 earlier private reviews.
 - **150+ findings reported since 2024**: 3 High, 17 Medium, 133 Low / Info / QA.
@@ -20,7 +20,7 @@ Private work is under NDA, so each private audit below shows the **protocol type
 
 | Date | Firm | Protocol type | Stack | Role / result |
 |---|---|---|---|---|
-| Nov – Dec 2026 | Cyfrin | RWA — tokenized real-estate positions, delivery-versus-payment settlement | Solidity | **Lead auditor**; fix review in progress |
+| Nov – Dec 2026 | Cyfrin | RWA — tokenized real-estate positions, delivery-versus-payment settlement | Solidity | In progress |
 | Nov – Dec 2026 | Pashov (invite-only) | RWA platform — liquid locker and gauge rewards | Solidity | In progress |
 | Nov – Dec 2026 | Shieldify | Multi-chain market-maker pool, LP yield and treasury | Solidity | Reported 1 High, 4 Medium, 2 Low; judging pending |
 | Nov 2026 | Cyfrin | RWA — deployed tokenized-fund contracts with cross-chain bridges | Solidity | Co-authored a 43-finding final report |
